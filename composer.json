@@ -8,7 +8,7 @@
     ],
     "require": {
         "ext-json": "*",
-        "webonyx/graphql-php": "^14.4",
+        "webonyx/graphql-php": "^15.32",
         "doctrine/orm": "^2.8"
     },
     "require-dev": {
